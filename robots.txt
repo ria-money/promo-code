@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ria-money.github.io/promo-code/sitemap.xml
